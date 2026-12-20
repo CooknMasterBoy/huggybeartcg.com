@@ -4,8 +4,8 @@
   "description": "Pokémon, Magic: The Gathering, and One Piece TCG from Indianapolis, IN.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#1E1108",
-  "theme_color": "#1E1108",
+  "background_color": "#0E2417",
+  "theme_color": "#0E2417",
   "icons": [
     {
       "src": "/icon-192.png",
